@@ -1,0 +1,44 @@
+# XcodeGen spec. GitHub's cloud Mac turns this into Jarvis.xcodeproj during the build,
+# so nobody has to open Xcode. See .github/workflows/build.yml.
+name: Jarvis
+
+options:
+  bundleIdPrefix: app.jarvislauncher
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+
+packages:
+  # Meta Wearables Device Access Toolkit, pinned to the release this app was written against.
+  MetaWearablesDAT:
+    url: https://github.com/facebook/meta-wearables-dat-ios
+    exactVersion: 1.0.1
+
+targets:
+  Jarvis:
+    type: application
+    platform: iOS
+    sources:
+      - path: Jarvis
+    scheme: {}
+    settings:
+      base:
+        PRODUCT_NAME: Jarvis
+        PRODUCT_BUNDLE_IDENTIFIER: app.jarvislauncher.Jarvis
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        # Xcode generates most of Info.plist and merges in Config/Info.plist
+        # (Meta SDK keys, URL scheme, Bluetooth background modes).
+        GENERATE_INFOPLIST_FILE: "YES"
+        INFOPLIST_FILE: Config/Info.plist
+        # This is the name you say: "Hey Meta, open the Jarvis app."
+        INFOPLIST_KEY_CFBundleDisplayName: Jarvis
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "Jarvis connects to your Meta AI glasses over Bluetooth so “Hey Meta” can open it."
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: "YES"
+        INFOPLIST_KEY_UILaunchScreen_Generation: "YES"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+    dependencies:
+      - package: MetaWearablesDAT
+        product: MWDATCore
