@@ -35,7 +35,7 @@ struct ContentView: View {
         }
 
         Section("How to use") {
-          Text("Put on your glasses and say “Hey Meta, open the Jarvis app.”")
+          Text("Put on your glasses and say “Hey Meta, open the Grok Bot app.”")
         }
 
         Section("Recent activity") {

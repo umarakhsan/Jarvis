@@ -33,9 +33,9 @@ targets:
         # (Meta SDK keys, URL scheme, Bluetooth background modes).
         GENERATE_INFOPLIST_FILE: "YES"
         INFOPLIST_FILE: Config/Info.plist
-        # This is the name you say: "Hey Meta, open the Jarvis app."
-        INFOPLIST_KEY_CFBundleDisplayName: Jarvis
-        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "Jarvis connects to your Meta AI glasses over Bluetooth so “Hey Meta” can open it."
+        # This is the name you say: "Hey Meta, open the Grok Bot app."
+        INFOPLIST_KEY_CFBundleDisplayName: "Grok Bot"
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "Grok Bot connects to your Meta AI glasses over Bluetooth so “Hey Meta” can open it."
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: "YES"
         INFOPLIST_KEY_UILaunchScreen_Generation: "YES"
         INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait

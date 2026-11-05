@@ -1,10 +1,10 @@
 # Jarvis launcher for Meta glasses
 
-Say **"Hey Meta, open the Jarvis app"** on your Meta glasses, and Jarvis starts a
+Say **"Hey Meta, open the Grok Bot app"** on your Meta glasses, and Jarvis starts a
 Grok Bot voice chat with your Bot named Jarvis. You talk through the glasses.
 
 ```
-"Hey Meta, open the Jarvis app"
+"Hey Meta, open the Grok Bot app"
         │
    Meta glasses ──► Meta AI app ──► Jarvis (this app)
                                        │  runs the "Call Jarvis" shortcut
@@ -55,7 +55,7 @@ AltStore refreshes the app in the background every week. The PC can stay off.
 
 ## 5. Use it
 
-Put on your glasses and say **"Hey Meta, open the Jarvis app."** Include "the", and say
+Put on your glasses and say **"Hey Meta, open the Grok Bot app."** Include "the", and say
 "open" rather than "start".
 
 ## If something doesn't work

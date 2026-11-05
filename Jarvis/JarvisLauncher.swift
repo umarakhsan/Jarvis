@@ -3,7 +3,7 @@ import MWDATCore
 import Observation
 import UIKit
 
-/// Listens for "Hey Meta, open the Jarvis app" and hands off to the "Call Jarvis"
+/// Listens for "Hey Meta, open the Grok Bot app" and hands off to the "Call Jarvis"
 /// shortcut, which starts a Grok Bot voice chat with Jarvis.
 ///
 /// The voice-channel handling follows Meta's BirdSpotter sample for DAT 1.0.1
@@ -253,7 +253,7 @@ final class JarvisLauncher {
     do {
       try stream.start(deviceIdentifier: preferred.identifier)
       listeningOn = preferred.identifier
-      channelStatus = "Listening for “Hey Meta, open the Jarvis app”"
+      channelStatus = "Listening for “Hey Meta, open the Grok Bot app”"
       log("Listening on \(preferred.nameOrId())")
     } catch {
       // Left empty on purpose: the next glasses or link change tries again.

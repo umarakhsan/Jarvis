@@ -21,7 +21,7 @@ struct JarvisApp: App {
     WindowGroup {
       ContentView(launcher: launcher)
         // Meta AI opens Jarvis through this link, both when you approve it during
-        // registration and when you say "Hey Meta, open the Jarvis app".
+        // registration and when you say "Hey Meta, open the Grok Bot app".
         .onOpenURL { url in launcher.handleOpenURL(url) }
         .task { launcher.start() }
     }
